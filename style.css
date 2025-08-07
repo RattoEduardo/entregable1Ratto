@@ -1,0 +1,22 @@
+body {
+    background-color: darkorange;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+h1 {
+    text-align: center;
+    color: #222
+}
+
+
+.descripcion {
+    font-size: 18px;
+    color: #444;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 1.5;
+}
